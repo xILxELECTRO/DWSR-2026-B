@@ -16,4 +16,4 @@ if (incrementButton && counter) {
   });
 }
 
-console.log('🎉VITE ⚡+ EXPRESS 🚂Working!!');
+console.log('🎉Estilos cargados correctamente 🎉');
