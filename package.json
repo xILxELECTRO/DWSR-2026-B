@@ -21,7 +21,7 @@
     "clean:logs": "rm -rf ./server/logs/*.log",
     "test": "vitest run",
     "test:watch": "vitest"
-},
+  },
   "dependencies": {
     "@rollup/rollup-linux-x64-gnu": "^4.64.6",
     "cookie-parser": "~1.4.4",
@@ -37,14 +37,16 @@
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.3",
     "concurrently": "^10.0.5",
+    "daisyui": "^5.8.3",
     "eslint": "^9.39.5",
-    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-config-airbnb-extended": "^3.3.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-import": "^2.32.0",
     "nodemon": "^3.1.14",
     "prettier": "^3.6.2",
     "supertest": "^7.3.2",
     "tailwindcss": "^4.3.3",
+    "typescript": "^5.9.3",
     "vite": "^5.4.21",
     "vitest": "^3.2.7"
   },

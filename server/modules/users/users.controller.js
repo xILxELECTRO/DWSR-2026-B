@@ -1,5 +1,5 @@
 // Controladores de usuarios
-import { listUsers } from "./users.service.js";
+import listUsers from './users.service.js';
 
 // Actions Methods for Users
 

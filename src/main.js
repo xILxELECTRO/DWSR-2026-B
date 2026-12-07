@@ -16,4 +16,4 @@ if (incrementButton && counter) {
   });
 }
 
-console.log('🎉Estilos cargados correctamente 🎉');
+console.info('🎉Estilos cargados correctamente 🎉');

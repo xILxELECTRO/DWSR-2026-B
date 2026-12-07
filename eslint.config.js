@@ -23,6 +23,7 @@ export default defineConfig([
     '.devcontainer/**',
     '.vscode/**',
     '.github/**',
+    'v/**',
     '*.config.js',
   ]),
   {
@@ -52,7 +53,10 @@ export default defineConfig([
       'no-unused-vars': ['error', { argsIgnorePattern: '^_' }],
       'import-x/extensions': ['error', 'ignorePackages'],
       'import-x/no-unresolved': ['error', { ignore: ['^#'] }],
-      'import-x/no-extraneous-dependencies': ['error', { devDependencies: [] }],
+      'import-x/no-extraneous-dependencies': [
+        'error',
+        { devDependencies: ['**/*.test.js', '**/*.test.mjs'] },
+      ],
     },
   },
   {

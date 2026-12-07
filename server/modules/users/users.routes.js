@@ -22,4 +22,5 @@ router.get("/register", register);
 router.get("/", getUsers);
 
 // Exportando el router de usuarios
+export { router };
 export default router;

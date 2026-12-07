@@ -13,4 +13,5 @@ router.get(["/", "/home", "/index"], renderHome);
 // GET '/about' - Muestra la página de información
 router.get("/about", about);
 
+export { router };
 export default router;

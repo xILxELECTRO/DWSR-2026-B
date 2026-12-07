@@ -1,4 +1,4 @@
-import { getHomeViewModel } from "./home.service.js";
+import getHomeViewModel from './home.service.js';
 
 export const about = (req, res) => {
   res.send("⚠️ UNDER CONSTRUCTION: GET /about ⚠️");

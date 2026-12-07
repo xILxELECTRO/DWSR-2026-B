@@ -18,8 +18,7 @@ import { fileURLToPath } from 'node:url';
 //import hbs from 'hbs';
 
 //Importar las rutas de la aplicacion
-import indexRouter from '#routes/index.js';
-import usersRouter from '#routes/users.js';
+import router from '#routes/index.js';
 //importando la funcion de configuracion de Hbs
 import configureHandlebars from '#server/lib/handlebars.js';
 import logger from '#server/lib/winston.js';
@@ -66,8 +65,7 @@ app.use(express.static(path.join(__dirname, '..', 'public')));
 
 // debug('🛣️ Registrando rutas');
 logger.info('🔨 Registrando rutas');
-app.use('/', indexRouter);
-app.use('/users', usersRouter);
+app.use('/', router);
 
 // catch 404 and forward to error handler
 app.use((req, res, next) => {

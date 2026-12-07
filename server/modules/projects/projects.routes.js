@@ -13,4 +13,5 @@ router.get("/", showDashboard);
 // GET '/projects/create' - Muestra el formulario para crear un nuevo proyecto
 router.get("/create", showCreateForm);
 
+export { router };
 export default router;
