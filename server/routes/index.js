@@ -1,3 +1,26 @@
+// // const express = require('express');
+import homeRouter from "../modules/home/home.routes.js";
+import diagnosticsRouter from "../modules/diagnostics/diagnostics.routes.js";
+import usersRouter from "../modules/users/users.routes.js";
+
+const domainRoutes = [
+  { basePath: "/", router: homeRouter },
+  { basePath: "/users", router: usersRouter },
+  {
+    basePath: "/",
+    router: diagnosticsRouter,
+    enabled: process.env.NODE_ENV !== "production",
+  },
+];
+
+export function addRoutes(app) {
+  for (const { basePath, router, enabled = true } of domainRoutes) {
+    if (!enabled) continue;
+    app.use(basePath, router);
+  }
+
+
+/*
 //const express = require('express');
 import express from 'express';
 import logger from '../lib/winston.js';
@@ -7,7 +30,7 @@ const indexRouter = express.Router();
 let counter = 0;
 const numbers = [];
 
-/* GET home page. */
+// GET home page. 
 indexRouter.get('/', (req, res, _next) => {
   counter += 1;
   numbers.push(counter);
@@ -15,7 +38,7 @@ indexRouter.get('/', (req, res, _next) => {
     title: 'Daniel Alberto',
     counter,
     numbers,
-  });
+  }); 
 });
 
 //rutas para pruebas de logs
@@ -56,3 +79,4 @@ if (process.env.NODE_ENV !== 'production') {
 
 //module.exports = router;
 export default indexRouter;
+*/

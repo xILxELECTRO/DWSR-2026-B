@@ -13,7 +13,7 @@ export default function configureHandlebars(app) {
   // Y estableciendo el layout principal en main
   const exphbs = createHbsEngine({
     extname: '.hbs',
-    defaultLayout: 'layout',
+    defaultLayout: 'main',
   });
 
   // Registrando el Helper de Vite
