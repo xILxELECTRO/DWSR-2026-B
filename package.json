@@ -18,9 +18,12 @@
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "clean:logs": "rm -rf ./server/logs/*.log"
-  },
+    "clean:logs": "rm -rf ./server/logs/*.log",
+    "test": "vitest run",
+    "test:watch": "vitest"
+},
   "dependencies": {
+    "@rollup/rollup-linux-x64-gnu": "^4.64.6",
     "cookie-parser": "~1.4.4",
     "debug": "~2.6.9",
     "express": "~4.16.1",
@@ -32,20 +35,22 @@
     "winston-daily-rotate-file": "^5.0.0"
   },
   "devDependencies": {
-    "@eslint/js": "^9.39.5",
     "@tailwindcss/vite": "^4.3.3",
     "concurrently": "^10.0.5",
     "eslint": "^9.39.5",
-    "eslint-config-airbnb-extended": "^3.3.0",
+    "eslint-config-airbnb-base": "^15.0.0",
     "eslint-config-prettier": "^10.1.8",
-    "globals": "^17.13.0",
+    "eslint-plugin-import": "^2.32.0",
     "nodemon": "^3.1.14",
-    "prettier": "^3.9.10",
+    "prettier": "^3.6.2",
+    "supertest": "^7.3.2",
     "tailwindcss": "^4.3.3",
-    "vite": "^8.3.2"
+    "vite": "^5.4.21",
+    "vitest": "^3.2.7"
   },
   "imports": {
     "#server/*": "./server/*",
-    "#routes/*": "./server/routes/*"
+    "#routes/*": "./server/routes/*",
+    "#lib/*": "./server/lib/*"
   }
 }
